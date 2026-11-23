@@ -1,0 +1,32 @@
+[
+    {
+        "choise": "Budget",
+        "icon": "cash-outline",
+        "type": "Budget",
+        "travail": "Revenu, dépenses du mois et abonnements. Le reste à dépenser se met à jour à chaque saisie."
+    },
+    {
+        "choise": "Maison",
+        "icon": "home-outline",
+        "type": "Maison",
+        "travail": "Courses, objets à acheter et réparations, avec une archive pour ce qui est terminé."
+    },
+    {
+        "choise": "Vehicule",
+        "icon": "car-sport-outline",
+        "type": "Vehicule",
+        "travail": "Kilométrage, entretiens à venir, assurance et vignette, avec une alerte avant l échéance."
+    },
+    {
+        "choise": "Sante",
+        "icon": "fitness-outlinee",
+        "type": "Sante",
+        "travail": "Médicaments et rappels, maladies suivies, médecins et hôpitaux à portée de main."
+    },
+    {
+        "choise": "Taches",
+        "icon": "checkbox-outline",
+        "type": "Taches",
+        "travail": "Rendez-vous, Taches, routine quotidienne et notes rapides dans une seule page."
+    }
+]
