@@ -79,7 +79,7 @@
                         <img src="images/<?= htmlspecialchars($projet['image']) ?>" alt="image de projet">
                         <div class="petit_definition">
                             <h2><?= htmlspecialchars($projet['titre']) ?></h2>
-                            <p class="defene"><?= htmlspecialchars(mb_substr($projet['defene'], 0, 200)) ?></p>
+                            <p class="definition"><?= htmlspecialchars(mb_substr($projet['definition'], 0, 200)) ?></p>
                             <div class="type_projet">
                                 <p><?= htmlspecialchars($projet['objectif']) ?></p>
                                 <p><?= htmlspecialchars($projet['type']) ?></p>
