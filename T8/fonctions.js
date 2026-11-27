@@ -10,5 +10,7 @@ function calculerMoyenne(notes){
 let groupeA = [12, 14, 16];
 let groupeB = [10, 18, 11, 13];
 
-console.log("le moyennes de groupe A est = ",calculerMoyenne(groupeA));
+let moyenneA = calculerMoyenne(groupeA);
+
+console.log("le moyennes de groupe A est = ",moyenneA);
 console.log("le moyennes de groupe B est = ",calculerMoyenne(groupeB));
