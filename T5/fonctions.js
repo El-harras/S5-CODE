@@ -1,10 +1,10 @@
 function afficherFin() {
-    console.log("=== Session terminée ===");
+    console.log("=== Session terminee ===");
 }
 
 function afficherDemarrage() {
-    console.log("=== Démarrage du système ===");
-    console.log("Statut : Opérationnel");
+    console.log("=== Demarrage du système ===");
+    console.log("Statut : Operationnel");
 }
 
 afficherDemarrage();
