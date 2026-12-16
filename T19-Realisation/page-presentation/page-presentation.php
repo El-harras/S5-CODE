@@ -51,7 +51,7 @@
                     <p class="petit">Reste à dépenser</p>
                     <p class="gros">3 420,50 <span>MAD</span></p>
                     <div class="barre">
-                        <div class="vert" style="width: 57%;"></div>
+                        <div class="vert"></div>
                     </div>
                     <p class="petit">57 % du budget utilisé</p>
                 </div>
@@ -59,7 +59,7 @@
                     <p class="etiquette taches">Tâches</p>
                     <p class="titre">3 sur 5 accomplies</p>
                     <div class="barre">
-                        <div class="teal" style="width: 60%;"></div>
+                        <div class="teal"></div>
                     </div>
                 </div>
             </div>
@@ -74,7 +74,7 @@
                     <p class="etiquette vehicule">Véhicule</p>
                     <p class="titre">Vidange dans 280 km</p>
                     <div class="barre">
-                        <div class="orange" style="width: 92%;"></div>
+                        <div class="orange"></div>
                     </div>
                 </div>
             </div>

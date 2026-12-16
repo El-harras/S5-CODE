@@ -150,14 +150,17 @@ section {
 
 .vert {
     background: #22b358;
+    width: 57%;
 }
 
 .teal {
     background: #12a595;
+    width: 60%;
 }
 
 .orange {
     background: #f08a24;
+    width: 92%;
 }
 
 .etiquette {
