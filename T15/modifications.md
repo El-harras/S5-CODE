@@ -1,7 +1,7 @@
-# Vérifier ses modifications 
+# Verifier ses modifications 
 - git diff
 
-# Quels fichiers sont modifiés ?
+# Quels fichiers sont modifies ?
  - git status
 # Quel est le contenu exact des modifications ?
  - git diff
