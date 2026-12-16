@@ -1,6 +1,6 @@
 /* =========================================================
    STYLE DU BLOG PERSONNEL (style.css)
-   Feuille de style unifiée (Niveau N1 - S2 à S6)
+   Feuille de style unifiee (Niveau N1 - S2 à S6)
    Couleurs brutes sans variables natives, styles de base
 ========================================================= */
 
@@ -238,7 +238,7 @@ a {
     padding-top: 12px;
 }
 
-/* 7. PAGE DE DÉTAIL D'ARTICLE */
+/* 7. PAGE DE DeTAIL D'ARTICLE */
 .entete-article-detail {
     text-align: center;
     padding: 48px 0 24px;
@@ -289,7 +289,7 @@ a {
     margin: 32px auto 0;
 }
 
-/* 8. PAGE CATÉGORIES & À PROPOS */
+/* 8. PAGE CATeGORIES & À PROPOS */
 .en-tete-categorie {
     margin-bottom: 32px;
 }
