@@ -4,7 +4,7 @@ function additionner(a, b) {
 
 let somme = additionner(10, 5);
 
-console.log("Somme calculée : " + somme);
+console.log("Somme calculee : " + somme);
 
 
 
@@ -14,4 +14,4 @@ function calculerTotal(prixUnitaire, quantite) {
 
 let total = calculerTotal(25, 4);
 
-console.log("Total calculé : " + total + " DH");
+console.log("Total calcule : " + total + " DH");
