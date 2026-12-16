@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mon Blog Personnel - Accueil</title>
-    <!-- CSS Organisé pour N1 -->
+    <!-- CSS Organise pour N1 -->
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/components.css">
 </head>
@@ -22,7 +22,7 @@
             </a>
             <ul class="liens-navigation">
                 <li><a href="public-index.html">Accueil</a></li>
-                <li><a href="public-categorie.html">Catégories</a></li>
+                <li><a href="public-categorie.html">Categories</a></li>
                 <li><a href="public-apropos.html">À propos</a></li>
             </ul>
             <a href="admin-login.html" class="bouton-principal">
@@ -37,12 +37,12 @@
     <section class="banniere-accueil">
         <h1>
             Mon Blog Personnel :<br>
-            <span>Développer &amp; Partager</span>
+            <span>Developper &amp; Partager</span>
         </h1>
         <p>
-            Découvrez mes derniers articles sur le développement web,
+            Decouvrez mes derniers articles sur le developpement web,
             l'architecture logicielle et les bonnes pratiques
-            d'intégration UI/UX.
+            d'integration UI/UX.
         </p>
         <div class="actions-banniere">
             <a href="#articles" class="bouton-principal">Lire les articles</a>
@@ -56,7 +56,7 @@
     <section id="articles" class="section-articles">
         <div class="conteneur-articles">
 
-            <!-- CATÉGORIES -->
+            <!-- CATeGORIES -->
             <section class="filtre-categories">
                 <h2>Explorer par thème</h2>
                 <div class="liste-filtres">
@@ -73,7 +73,7 @@
             <div class="entete-liste-articles">
                 <div>
                     <h2>Dernières publications</h2>
-                    <p>Les articles les plus récents de la communauté.</p>
+                    <p>Les articles les plus recents de la communaute.</p>
                 </div>
                 <a href="public-categorie.html" class="lien-voir-tout">Explorer tout</a>
             </div>
@@ -112,13 +112,13 @@
         <div class="conteneur-pied-de-page">
             <div class="colonne-pied-de-page">
                 <h2>Mon Blog</h2>
-                <p>Partager des connaissances, des tutoriels et des découvertes sur le développement web.</p>
+                <p>Partager des connaissances, des tutoriels et des decouvertes sur le developpement web.</p>
             </div>
             <div class="colonne-pied-de-page">
                 <h2>Navigation</h2>
                 <ul>
                     <li><a href="public-index.html">Accueil</a></li>
-                    <li><a href="public-categorie.html">Catégories</a></li>
+                    <li><a href="public-categorie.html">Categories</a></li>
                     <li><a href="public-apropos.html">À propos</a></li>
                 </ul>
             </div>
