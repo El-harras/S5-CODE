@@ -1,4 +1,4 @@
-//additionne tous les éléments du tableau.
+//additionne tous les elements du tableau.
 function calculerSomme(tableau){
     let somme = 0;
     for(let i=0; i < tableau.length; i++){
