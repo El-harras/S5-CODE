@@ -15,18 +15,18 @@
         "img": "javascript_image.png",
         "alt": "javascript_image",
         "longe": "JavaScript",
-        "role": "Interactivité et logique"
+        "role": "Interactivite et logique"
     },
     {
         "img": "php_image.png",
         "alt": "php_image",
         "longe": "PHP",
-        "role": "Développement back-end"
+        "role": "Developpement back-end"
     },
     {
         "img": "mysql_image.png",
         "alt": "mysql_image",
         "longe": "MySQL",
-        "role": "Gestion des bases de données"
+        "role": "Gestion des bases de donnees"
     }
 ]

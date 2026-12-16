@@ -1,14 +1,14 @@
 [
     {
         "titre": "LifeFlow",
-        "definition": "Une application web pour organiser les Taches les rendez-vous et les activités du quotidien",
+        "definition": "Une application web pour organiser les Taches les rendez-vous et les activites du quotidien",
         "image": "image_projet.png",
         "objectif": "Organisation",
         "type": "Web app"
     },
     {
         "titre": "SPARK",
-        "definition": "Application web pour organiser les Taches et suivre les sessions de concentration,afin de mieux gérer les Taches importantes.",
+        "definition": "Application web pour organiser les Taches et suivre les sessions de concentration,afin de mieux gerer les Taches importantes.",
         "image": "spark.png",
         "objectif": "Organisation",
         "type": "Web app"

@@ -22,12 +22,12 @@
                 <strong>Bonjour moi c'est</strong>
                 <br><span class="nom"><strong>MOHAMED EL HARRAS</strong>
             </h1>
-            <p>Je conçois des expériences web simples utiles et élégantes.</p>
+            <p>Je conçois des experiences web simples utiles et elegantes.</p>
             <p class="apercu">
-                Passionné par le développement web, j'apprends chaque jour de nouvelles
-                technologies et j'aime créer des projets concrets qui apportent une vraie valeur.
+                Passionne par le developpement web, j'apprends chaque jour de nouvelles
+                technologies et j'aime creer des projets concrets qui apportent une vraie valeur.
             </p>
-            <a class="button">Découvrir mon projet</a>
+            <a class="button">Decouvrir mon projet</a>
         </div>
 
         <div class="definition">
@@ -36,11 +36,11 @@
             </div>
             <div class="a_propos">
                 <h1>A propos</h1>
-                <P>Je suis Mohamed, un passionné de développement web.
-                    Actuellement en formation chez Solicode, je me spécialise dans
-                    la création d'applications web modernes et fonctionnelles.
-                    J'aime apprendre, relever de nouveaux défis et transformer
-                    des idées en projets concrets.
+                <P>Je suis Mohamed, un passionne de developpement web.
+                    Actuellement en formation chez Solicode, je me specialise dans
+                    la creation d'applications web modernes et fonctionnelles.
+                    J'aime apprendre, relever de nouveaux defis et transformer
+                    des idees en projets concrets.
                 </P>
                 <a class="button">En formation chez Solicode</a>
             </div>
@@ -53,7 +53,7 @@
         <div class="competence">
             <div class="title">
                 <img src="images/image2.png" alt="image </>" class="imgs">
-                <h3>Compétences & apprentissages</h3>
+                <h3>Competences & apprentissages</h3>
             </div>
             <div class="qualites">
                 <?php foreach ($competences as $competence): ?>
@@ -84,7 +84,7 @@
                                 <p><?= htmlspecialchars($projet['objectif']) ?></p>
                                 <p><?= htmlspecialchars($projet['type']) ?></p>
                             </div>
-                            <a class="button" href="#">Voir les détails du projet</a>
+                            <a class="button" href="#">Voir les details du projet</a>
                         </div>
                     </div>
                 <?php endforeach; ?>
@@ -98,8 +98,8 @@
                 <img src="images/image_email.png" alt="image email" class="imgs">
                 <div>
                     <h3>Restons en contact</h3>
-                    <P>Une question, une opportunité ou simplement envie d'échanger ?
-                        N'hésitez pas à me contacter !
+                    <P>Une question, une opportunite ou simplement envie d'echanger ?
+                        N'hesitez pas à me contacter !
                     </P>
                 </div>
             </div>
