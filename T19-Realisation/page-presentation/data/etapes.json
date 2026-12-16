@@ -1,14 +1,14 @@
 [
     {
-        "option": "Créez votre compte",
-        "action": "Prénom, e-mail et mot de passe. Un code reçu par e-mail confirme ladresse."
+        "option": "Creez votre compte",
+        "action": "Prenom, e-mail et mot de passe. Un code reçu par e-mail confirme ladresse."
     },
     {
         "option": "Choisissez vos modules",
         "action": "Budget, maison, Vehicule, Sante. Vous pouvez en changer quand vous voulez."
     },
     {
-        "option": "Ouvrez votre journée",
-        "action": "L accueil rassemble les priorités et un résumé de chaque module actif."
+        "option": "Ouvrez votre journee",
+        "action": "L accueil rassemble les priorites et un resume de chaque module actif."
     }
 ]

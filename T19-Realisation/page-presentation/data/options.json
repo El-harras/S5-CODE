@@ -3,25 +3,25 @@
         "choise": "Budget",
         "icon": "cash-outline",
         "type": "Budget",
-        "travail": "Revenu, dépenses du mois et abonnements. Le reste à dépenser se met à jour à chaque saisie."
+        "travail": "Revenu, depenses du mois et abonnements. Le reste à depenser se met à jour à chaque saisie."
     },
     {
         "choise": "Maison",
         "icon": "home-outline",
         "type": "Maison",
-        "travail": "Courses, objets à acheter et réparations, avec une archive pour ce qui est terminé."
+        "travail": "Courses, objets à acheter et reparations, avec une archive pour ce qui est termine."
     },
     {
         "choise": "Vehicule",
         "icon": "car-sport-outline",
         "type": "Vehicule",
-        "travail": "Kilométrage, entretiens à venir, assurance et vignette, avec une alerte avant l échéance."
+        "travail": "Kilometrage, entretiens à venir, assurance et vignette, avec une alerte avant l echeance."
     },
     {
         "choise": "Sante",
         "icon": "fitness-outlinee",
         "type": "Sante",
-        "travail": "Médicaments et rappels, maladies suivies, médecins et hôpitaux à portée de main."
+        "travail": "Medicaments et rappels, maladies suivies, medecins et hôpitaux à portee de main."
     },
     {
         "choise": "Taches",

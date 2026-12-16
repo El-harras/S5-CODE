@@ -26,15 +26,15 @@
         <div class="resume">
             <p class="Soutien">Une vie plus sereine</p>
             <h1>Tout ce qui compte,<br>dans un seul flux.</h1>
-            <p>LifeFlow réunit votre budget, votre maison, votre Vehicule, votre Sante, vos<br>
+            <p>LifeFlow reunit votre budget, votre maison, votre Vehicule, votre Sante, vos<br>
                 Taches et vos rendez-vous dans un espace personnel. Chaque matin, vous<br>
                 voyez ce qui demande votre attention.
             </p>
             <a href="" class="creer">creer un compte</a>
             <a href="" class="connecter">J'ai deja un compte</a>
             <div class="propietes">
-                <p><ion-icon name="play-outline"></ion-icon>Données visibles par vous seul</p>
-                <p><ion-icon name="play-outline"></ion-icon>Téléphone et ordinateur</p>
+                <p><ion-icon name="play-outline"></ion-icon>Donnees visibles par vous seul</p>
+                <p><ion-icon name="play-outline"></ion-icon>Telephone et ordinateur</p>
                 <p><ion-icon name="play-outline"></ion-icon>العربية · Français · English</p>
             </div>
         </div>
@@ -47,7 +47,7 @@
     <main>
         <div>
             <h2>Cinq espaces pour le quotidien</h2>
-            <p class="text">Activez ceux dont vous avez besoin. Les autres restent cachés sans rien perdre.</p>
+            <p class="text">Activez ceux dont vous avez besoin. Les autres restent caches sans rien perdre.</p>
             <!--php-->
             <div class="cinq">
                 <?php foreach ($options as $option): ?>
@@ -61,8 +61,8 @@
         </div>
 
         <div>
-            <h2>Prêt en trois étapes</h2>
-            <P class="text">Moins de deux minutes entre l'inscription et votre première journée.</P>
+            <h2>Prêt en trois etapes</h2>
+            <P class="text">Moins de deux minutes entre l'inscription et votre première journee.</P>
             <div class="pret">
                 <?php foreach ($etapes as $etape): ?>
                     <div class="etapes">
