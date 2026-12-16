@@ -4,5 +4,5 @@ require_once 'fonctions.php';
 $articles = get_derniers_articles();
 $categories = get_categories();
 
-echo "Articles trouvés : " . count($articles) . "\n";
-echo "Catégories trouvées : " . count($categories) . "\n";
+echo "Articles trouves : " . count($articles) . "\n";
+echo "Categories trouvees : " . count($categories) . "\n";
